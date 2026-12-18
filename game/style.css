@@ -1,0 +1,52 @@
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:#fff7e6;
+background:radial-gradient(900px 500px at 50% -10%,#3b2a63,#14102b 60%),#14102b;min-height:100vh}
+#app{max-width:1180px;margin:0 auto;padding:18px}
+.screen{text-align:center}
+h1{font-size:52px;letter-spacing:2px;margin:14px 0;text-shadow:0 0 24px #ffb347}
+.pitch{font-size:20px;max-width:860px;margin:8px auto 16px;line-height:1.45}
+.nights{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:16px 0}
+.night{background:#241b47;border:2px solid #55448f;border-radius:12px;padding:10px 4px;display:flex;flex-direction:column;gap:4px}
+.night span{font-size:30px}.night.boss{border-color:#ffb347;background:#3a2450}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.btn{font:inherit;font-size:18px;padding:10px 20px;border-radius:12px;border:2px solid #8a74d6;background:#2c2160;color:#fff7e6;cursor:pointer}
+.btn:hover{background:#3d2f82}.btn.sel{background:#ffb347;color:#241b47;border-color:#fff}
+.btn.big{font-size:24px;padding:14px 34px;background:#e4572e;border-color:#ffd94d;font-weight:bold}
+.how{font-size:17px;opacity:.92}
+.topbar{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;font-size:18px;background:#241b47;border-radius:12px;padding:10px}
+.tide{color:var(--suit);font-weight:bold}
+.relics{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:10px 0;font-size:15px}
+.relic{background:#3a2c14;border:1px solid #ffb347;border-radius:999px;padding:4px 12px}
+.foe{display:flex;gap:20px;align-items:center;justify-content:center;background:linear-gradient(#2c1e52,#1d1540);
+border:2px solid #55448f;border-radius:18px;padding:14px 22px}
+.avatar{font-size:84px;filter:drop-shadow(0 0 18px #ffb347)}
+.foeinfo{flex:1;max-width:560px;text-align:left}.foeinfo h2{margin:0 0 8px;font-size:30px}
+.foehand small{display:block;margin-bottom:6px}.back{display:inline-block;font-size:30px;background:#4a2c6d;
+border:2px solid #ffd94d;border-radius:8px;padding:8px 6px;margin:2px;transform:rotate(-4deg)}
+.hpbar{position:relative;height:26px;background:#0d0a20;border-radius:8px;overflow:hidden;border:1px solid #8a74d6}
+.hpbar i{position:absolute;inset:0;right:auto;background:linear-gradient(90deg,#e4572e,#ffb347)}
+.hpbar.you-hp i{background:linear-gradient(90deg,#2e9e5b,#7ee787)}
+.hpbar b{position:relative;font-size:16px;line-height:26px;text-shadow:0 1px 3px #000}
+.badges{display:flex;gap:10px;margin-top:8px;flex-wrap:wrap;font-size:17px}
+.intent{background:#e4572e;border-radius:8px;padding:3px 12px;font-weight:bold}
+.fx{font-size:20px;min-height:28px;margin:12px 0;color:#ffd94d;font-weight:bold}
+.playerrow{display:flex;align-items:center;gap:18px;justify-content:center}
+.you{flex:1;max-width:560px;text-align:left}.you h3{margin:0 0 6px;font-size:21px}
+.pile{background:#241b47;border:2px dashed #8a74d6;border-radius:12px;padding:10px 16px;min-width:110px}
+.pile b{font-size:30px;display:block}.pile small{font-size:13px;letter-spacing:1px}
+.hand{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:18px 0 6px;min-height:210px}
+.card{position:relative;width:158px;height:212px;border-radius:16px;border:3px solid var(--suit,#ffd94d);
+background:linear-gradient(160deg,#fff8ea,#f3dfba);color:#241b47;font:inherit;cursor:pointer;
+display:flex;flex-direction:column;align-items:center;padding:12px 8px;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-14px) rotate(-1deg);box-shadow:0 16px 30px #000a}
+.card.dim{opacity:.45;filter:grayscale(.6)}
+.card .cost{position:absolute;top:8px;left:10px;font-weight:bold;font-size:18px}
+.card .shape{font-size:44px;color:var(--suit,#e4572e);line-height:1}
+.card .cname{font-weight:bold;font-size:18px;margin:4px 0}
+.card .cval{font-size:40px;font-weight:bold}
+.card .ctext{font-size:15px;line-height:1.3}
+.card .csuit{margin-top:auto;font-size:13px;font-weight:bold;color:var(--suit,#e4572e);letter-spacing:1px}
+.choices{display:flex;gap:26px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.choice h3{margin:0 0 10px}
+.end h1{font-size:46px}.end.win h1{color:#7ee787}.end.loss h1{color:#ff7a6b}
+.empty{opacity:.7}
+@media(max-width:800px){.nights{grid-template-columns:repeat(2,1fr)}h1{font-size:36px}.card{width:132px;height:186px}}
